@@ -1,4 +1,5 @@
 from os import getenv
+
 from dotenv import load_dotenv
 
 
@@ -22,3 +23,7 @@ class Database:
             "Encrypt=yes;"
             "TrustServerCertificate=yes;"
         )
+
+
+db = Database()
+print(db.connection_string)

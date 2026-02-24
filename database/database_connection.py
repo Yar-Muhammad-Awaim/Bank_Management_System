@@ -1,4 +1,3 @@
-# TODO Implement Connection Pooling
 import logging
 
 import pyodbc
